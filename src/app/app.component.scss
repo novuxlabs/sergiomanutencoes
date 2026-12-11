@@ -106,7 +106,8 @@ main { overflow: hidden; }
 .photo-caption span:last-child { display: grid; gap: 3px; }
 .photo-caption strong { color: var(--blue-deep); font-size: 12px; }
 .photo-caption small { color: var(--muted); font-size: 10px; }
-.hero__sunburst { position: absolute; top: 8px; right: -17px; color: white; font-size: 74px; line-height: 1; }
+.hero__tool-badge { position: absolute; z-index: 2; top: 42px; right: -4px; display: grid; width: 62px; height: 62px; place-items: center; border: 4px solid var(--yellow); border-radius: 50%; background: white; color: var(--blue); box-shadow: 0 8px 22px rgb(11 46 88 / 13%); }
+.hero__tool-badge svg { width: 31px; height: 31px; }
 
 .services { padding: 112px clamp(32px, 7.7vw, 112px) 76px; background: var(--cream); }
 .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 40px; max-width: 1280px; margin: 0 auto 48px; }
@@ -124,7 +125,8 @@ main { overflow: hidden; }
 .service-card h3 { margin: 21px 0 6px; color: var(--blue-deep); font-size: 19px; letter-spacing: -.035em; }
 .service-card p { margin: 0; color: var(--muted); font-size: 12px; }
 .services-note { display: flex; align-items: center; gap: 15px; max-width: 1280px; margin: 42px auto 0; padding: 19px 0 0; border-top: 1px solid #e8e4da; }
-.services-note__spark { color: #c49400; font-size: 23px; }
+.services-note__icon { display: grid; width: 38px; height: 38px; flex: 0 0 38px; place-items: center; border-radius: 12px; background: #fff1bd; color: var(--blue); }
+.services-note__icon svg { width: 23px; height: 23px; }
 .services-note p { flex: 1; margin: 0; color: var(--muted); font-size: 13px; }
 .services-note p strong { color: var(--blue-deep); }
 .services-note a { color: var(--blue); font-size: 12px; font-weight: 700; text-decoration: none; }
@@ -194,7 +196,8 @@ a:focus-visible { outline: 3px solid #b97800; outline-offset: 4px; }
   .hero__photo { object-position: 58% center; }
   .photo-caption { right: 0; bottom: 0; min-width: 190px; padding: 11px 14px; }
   .photo-caption__icon { width: 30px; height: 30px; }
-  .hero__sunburst { top: -15px; right: -6px; font-size: 52px; }
+  .hero__tool-badge { top: 22px; right: -2px; width: 52px; height: 52px; border-width: 3px; }
+  .hero__tool-badge svg { width: 27px; height: 27px; }
   .services { padding: 68px 22px 48px; }
   .section-heading { align-items: flex-start; flex-direction: column; gap: 14px; margin-bottom: 28px; }
   .section-kicker { margin-bottom: 11px; font-size: 9px; }
@@ -209,7 +212,8 @@ a:focus-visible { outline: 3px solid #b97800; outline-offset: 4px; }
   .service-card h3 { margin: 4px 24px 2px 0; font-size: 16px; }
   .service-card p { align-self: start; font-size: 10px; }
   .services-note { align-items: flex-start; gap: 10px; margin-top: 26px; padding-top: 17px; }
-  .services-note__spark { font-size: 18px; }
+  .services-note__icon { width: 32px; height: 32px; flex-basis: 32px; border-radius: 10px; }
+  .services-note__icon svg { width: 20px; height: 20px; }
   .services-note p { font-size: 11px; line-height: 1.5; }
   .services-note a { white-space: nowrap; font-size: 10px; }
   .footer { align-items: flex-start; flex-direction: column; gap: 9px; padding: 24px 22px; font-size: 9px; }
