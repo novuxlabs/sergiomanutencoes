@@ -18,8 +18,9 @@ Melhorar a compreensão e a apresentação do site para buscas de serviços resi
 
 ## Restrições e decisões
 
-- A única área confirmada é Guaianases; não listar bairros vizinhos como atendidos sem confirmação.
+- Áreas confirmadas pelo responsável: Guaianases, Itaim Paulista, São Miguel Paulista, Suzano, Poá, Ferraz de Vasconcelos, Itaquera e Tatuapé.
+- Domínio de produção informado: `https://sergiomanutencoes.vercel.app/`.
 - O telefone do WhatsApp foi informado pelo responsável: +55 11 98540-5172.
 - O endereço é omitido para não expor endereço residencial de prestador que atende no local do cliente.
-- Não inventar URL pública, canonical, sitemap absoluto, avaliações, horários ou serviços.
+- Não inventar avaliações, horários ou serviços.
 - SEO não garante primeiro lugar; Perfil da Empresa no Google continua necessário.
