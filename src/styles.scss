@@ -1,5 +1,13 @@
-/* You can add global styles to this file, and also import other style files */
-*{
-    margin: 0px;
-    font-family: "Arvo";
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  min-width: 320px;
+  margin: 0;
+  font-family: Inter, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
+
+button, a { font: inherit; }

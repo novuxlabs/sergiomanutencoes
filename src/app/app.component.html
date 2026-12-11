@@ -1,64 +1,125 @@
-<section class="main">
-  <div class="header">
-    <h1 class="ml-60">Sergio Oliveira</h1>
-    <span class="ml-60">manutenções</span>
-  </div>
-  <div class="flex flex-d">
-    <div class="title">
-      <div class="ml-60 holder flex-d">
-        <span class="badge">Manutenção residencial</span>
-        <h1>Seu Lar <br> Sem Defeitos</h1>
-        <span>Preço justo e qualidade!</span>
-        <span>Reparos, consertos e reformas.</span>
-        <button class="flex-d">
-          Fale no Whatsapp
-          <img src="whatsapp.png" alt="" srcset="">
-        </button>
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__topbar">
+      <a class="brand" href="#inicio" aria-label="Sergio Oliveira, início">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="m8 22 16-13 16 13v17H8V22Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" />
+            <path d="M19 39V26h10v13M14 22h20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="brand__copy">
+          <strong>Sergio Oliveira</strong>
+        </span>
+      </a>
+    </div>
+
+    <div class="hero__content" id="inicio">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="eyebrow__dot"></span> Manutenção residencial em Guaianases</p>
+        <h1 id="hero-title">Pedreiro e<br /><span>reparos gerais.</span></h1>
+        <p class="hero__description">Elétrica, hidráulica, pintura, alvenaria, reformas e limpeza de estofados.</p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#servicos">Veja como posso ajudar <span aria-hidden="true">→</span></a>
+          <span class="hero__note">Preço justo e qualidade no serviço.</span>
+        </div>
+        <div class="hero__proof" aria-label="Tipos de serviço">
+          <span>Pequenos reparos</span>
+          <span>Instalações</span>
+          <span>Reformas</span>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <div class="hero__photo-frame">
+          <img class="hero__photo" src="sergio.png" alt="Sergio realizando um serviço de manutenção elétrica" />
+        </div>
+        <div class="photo-caption">
+          <span class="photo-caption__icon" aria-hidden="true">✓</span>
+          <span><strong>Sergio Oliveira</strong><small>Manutenção com capricho</small></span>
+        </div>
+        <span class="hero__sunburst" aria-hidden="true">✳</span>
       </div>
     </div>
-    <div class="photo">
-      <img src="sergio.png" alt="" srcset="">
+  </section>
+
+  <section class="services" id="servicos" aria-labelledby="services-title">
+    <div class="section-heading">
+      <div>
+        <p class="section-kicker">O que eu faço</p>
+        <h2 id="services-title">Serviços para cuidar<br class="desktop-break" /> da sua casa<span>.</span></h2>
+      </div>
+      <p class="section-heading__aside">Do ajuste que não pode esperar àquela melhoria que você planeja faz tempo.</p>
     </div>
-  </div>
-</section>
-<section class="services">
-  <div class="flex flex-d">
-    <h1 class="ml-60 serv">Serviços</h1>
-  </div>
-  <div class="cards flex-d">
-    <div class="icons">
-      <img src="rolo.png" alt="" srcset="">
-      <span>Pinturas</span>
-      <span class="info">Internas e Externas</span>
+
+    <div class="service-grid">
+      <article class="service-card">
+        <span class="service-card__number">01</span>
+        <div class="service-card__icon"><img src="rolo.png" alt="" /></div>
+        <h3>Pinturas</h3>
+        <p>Internas e externas</p>
+      </article>
+      <article class="service-card">
+        <span class="service-card__number">02</span>
+        <div class="service-card__icon"><img src="tomada.png" alt="" /></div>
+        <h3>Elétrica</h3>
+        <p>Instalações e reparos</p>
+      </article>
+      <article class="service-card">
+        <span class="service-card__number">03</span>
+        <div class="service-card__icon"><img src="alvenaria.png" alt="" /></div>
+        <h3>Alvenaria</h3>
+        <p>Pequenas e médias obras</p>
+      </article>
+      <article class="service-card">
+        <span class="service-card__number">04</span>
+        <div class="service-card__icon"><img src="piso.png" alt="" /></div>
+        <h3>Pisos</h3>
+        <p>Assentamentos e reparos</p>
+      </article>
+      <article class="service-card">
+        <span class="service-card__number">05</span>
+        <div class="service-card__icon"><img src="vazamento.png" alt="" /></div>
+        <h3>Hidráulica</h3>
+        <p>Consertos e instalações</p>
+      </article>
+      <article class="service-card">
+        <span class="service-card__number">06</span>
+        <div class="service-card__icon"><img src="casa.png" alt="" /></div>
+        <h3>Reformas</h3>
+        <p>Em geral</p>
+      </article>
+      <article class="service-card">
+        <span class="service-card__number">07</span>
+        <div class="service-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 23v-5a5 5 0 0 1 5-5h18a5 5 0 0 1 5 5v5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+            <path d="M8 23a4 4 0 0 1 4 4v8h24v-8a4 4 0 1 1 8 0v11H4V27a4 4 0 0 1 4-4Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" />
+            <path d="M12 35v4m24-4v4M16 20v-2h16v2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+            <path d="m37 7 1.2 3.3L41.5 11.5l-3.3 1.2L37 16l-1.2-3.3-3.3-1.2 3.3-1.2L37 7Z" fill="currentColor" />
+          </svg>
+        </div>
+        <h3>Limpeza de estofados</h3>
+        <p>Sofás, poltronas e cadeiras</p>
+      </article>
     </div>
-    <div class="icons">
-      <img src="tomada.png" alt="" srcset="">
-      <span>Elétrica</span>
-      <span class="info">Instalações e reparos</span>
+
+    <div class="services-note">
+      <span class="services-note__spark" aria-hidden="true">✳</span>
+      <p>Tem algo para consertar ou melhorar? <strong>Vamos cuidar disso.</strong></p>
+      <a href="#inicio" aria-label="Voltar ao início">Voltar ao início <span aria-hidden="true">↑</span></a>
     </div>
-    <div class="icons">
-      <img src="alvenaria.png" alt="" srcset="">
-      <span>Alvenaria</span>
-      <span class="info">Pequenas e médias obras</span>
-    </div>
-    <div class="icons">
-      <img src="piso.png" alt="" srcset="">
-      <span>Pisos</span>
-      <span class="info">Assentamentos e reparos</span>
-    </div>
-    <div class="icons">
-      <img src="vazamento.png" alt="" srcset="">
-      <span>Hidraulíca</span>
-      <span class="info">Consertos e Instalações</span>
-    </div>
-    <div class="icons">
-      <img src="casa.png" alt="" srcset="">
-      <span>Reformas</span>
-      <span class="info">Em geral</span>
-    </div>
-  </div>
-</section>
-<section class="footer ml-60 mr-60">
-  <span>Todos os Direitos Reservados.</span>
-  <a href="">Desenvolvido por Novux Labs.</a>
-</section>
+  </section>
+
+  <footer class="footer">
+    <a class="footer__brand" href="#inicio">Sergio Oliveira <span>· Manutenções</span></a>
+    <span>Todos os direitos reservados.</span>
+    <span class="footer__credit">Desenvolvido por Novux Labs.</span>
+  </footer>
+</main>
+
+<a class="whatsapp-float" href="https://wa.me/5511985405172?text=Ol%C3%A1%2C%20tudo%20bem%3F%20Vi%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20seus%20servi%C3%A7os.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F" target="_blank" rel="noopener noreferrer" aria-label="Fale com Sergio pelo WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <path fill="currentColor" d="M16.02 3a12.7 12.7 0 0 0-10.9 19.22L3.4 29l6.96-1.68A12.7 12.7 0 1 0 16.02 3Zm0 23.1c-1.94 0-3.84-.52-5.5-1.5l-.4-.23-4.13 1 1.02-4.03-.26-.42a10.35 10.35 0 1 1 9.27 5.18Zm5.68-7.76c-.31-.16-1.84-.91-2.13-1.01-.29-.1-.5-.16-.71.16-.21.31-.81 1.01-1 1.22-.18.21-.36.24-.67.08-.31-.15-1.3-.48-2.48-1.53-.91-.81-1.52-1.82-1.7-2.13-.18-.31-.02-.48.14-.64.14-.14.31-.36.46-.54.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.71-1.71-.97-2.34-.25-.61-.51-.52-.71-.53h-.6c-.21 0-.55.08-.84.39-.29.31-1.1 1.07-1.1 2.62s1.13 3.04 1.28 3.25c.16.21 2.22 3.39 5.37 4.75.75.32 1.34.51 1.8.65.76.24 1.46.2 2.01.12.61-.09 1.84-.75 2.1-1.48.26-.73.26-1.35.18-1.48-.08-.13-.29-.21-.6-.37Z" />
+  </svg>
+</a>
